@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/firebaseauthentication" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/mausambibhag" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/navigationroutesprojects" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/taskly_dummy_project" vcs="Git" />
+  </component>
+</project>
